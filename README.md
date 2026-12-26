@@ -1,89 +1,127 @@
-<div align="center">
-
-<img src="assets/hero.png" width="100%" alt="Cursed Energy × Limitless — AI/ML Engineer" />
-
-# Hi, I'm YOUR_NAME
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=35AFFF&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer;Turning+Data+Into+Intelligence;Beyond+the+Limits+of+Code" alt="AI/ML Engineer — Turning Data Into Intelligence" />
-
-<img src="assets/energy.svg" width="100%" alt="Red and blue energy divider" />
-
-</div>
-
-## 🔴 The Sorcerer Behind the Code
-
-I'm an AI/ML enthusiast interested in building intelligent systems and exploring the intersection of data, algorithms and real-world problems.
-
-- 🔭 Currently working on: **YOUR_CURRENT_PROJECT**
-- 🌱 Currently learning: **YOUR_LEARNING_FOCUS**
-- 💬 Ask me about: **YOUR_EXPERTISE**
-- ⚡ Goal: Turn complex problems into meaningful solutions.
-
-## 🔵 Cursed Techniques · Tech Stack
-
-<!-- Example badges: keep only technologies you actually use. -->
-<div align="center">
-
-**Languages & Data**
-
-![Python](https://img.shields.io/badge/Python-101018?style=for-the-badge&logo=python&logoColor=35AFFF)
-![SQL](https://img.shields.io/badge/SQL-101018?style=for-the-badge&logo=postgresql&logoColor=35AFFF)
-![NumPy](https://img.shields.io/badge/NumPy-101018?style=for-the-badge&logo=numpy&logoColor=35AFFF)
-![Pandas](https://img.shields.io/badge/Pandas-101018?style=for-the-badge&logo=pandas&logoColor=35AFFF)
-
-**AI & Machine Learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-101018?style=for-the-badge&logo=pytorch&logoColor=FF3158)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-101018?style=for-the-badge&logo=tensorflow&logoColor=FF3158)
-![Scikit Learn](https://img.shields.io/badge/Scikit--learn-101018?style=for-the-badge&logo=scikitlearn&logoColor=FF3158)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-101018?style=for-the-badge&logo=huggingface&logoColor=FF3158)
-
-**Engineering Tools**
-
-![Git](https://img.shields.io/badge/Git-101018?style=for-the-badge&logo=git&logoColor=A56BFF)
-![Docker](https://img.shields.io/badge/Docker-101018?style=for-the-badge&logo=docker&logoColor=A56BFF)
-![Jupyter](https://img.shields.io/badge/Jupyter-101018?style=for-the-badge&logo=jupyter&logoColor=A56BFF)
-![FastAPI](https://img.shields.io/badge/FastAPI-101018?style=for-the-badge&logo=fastapi&logoColor=A56BFF)
-
-<img src="assets/energy.svg" width="100%" alt="Energy divider" />
-</div>
-
-## 🟣 Domain Expansion · Featured Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [PROJECT_01](https://github.com/YOUR_USERNAME/PROJECT_01) | YOUR_PROJECT_DESCRIPTION | YOUR_STACK |
-| [PROJECT_02](https://github.com/YOUR_USERNAME/PROJECT_02) | YOUR_PROJECT_DESCRIPTION | YOUR_STACK |
-| [PROJECT_03](https://github.com/YOUR_USERNAME/PROJECT_03) | YOUR_PROJECT_DESCRIPTION | YOUR_STACK |
-
-## ⚡ Power Level · GitHub Stats
-
-<div align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=08080C&title_color=FF3158&text_color=F5F5F5&icon_color=35AFFF" alt="GitHub statistics" />
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=08080C&title_color=35AFFF&text_color=F5F5F5" alt="Top languages" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=08080C&ring=FF3158&fire=FF3158&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=35AFFF&sideLabels=35AFFF&dates=AAAAAA" alt="Contribution streak" />
-</div>
-
-## 🌌 Cursed Energy Flow · Activity
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=08080C&color=35AFFF&line=FF3158&point=A56BFF&hide_border=true" alt="Contribution activity graph" />
-
-## 🤝 Enter My Domain
+<img src="banner_animated.svg">
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-101018?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN/)
-[![Email](https://img.shields.io/badge/Email-E50935?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+# 🕸️ AI/ML Engineer 🕸️
 
-<img src="assets/energy.svg" width="100%" alt="Energy divider" />
+### 🕸️ Swinging Through Code • Building Intelligent Systems • Saving Bugs One Commit at a Time 🕸️
 
-**CURSED ENERGY × LIMITLESS**
+<br>
 
-*Beyond the limits of intelligence.*
+<p>
+ <b> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=E62429&center=true&vCenter=true&width=900&lines=AI+%7C+Machine+Learning+Engineer;Deep+Learning+Explorer;NLP+%7C+LLMs+%7C+RAG;Open+Source+Web+Slinger;Always+Learning+Something+New+🕷️" />
+ </b></p>
 
 </div>
+
+---
+<div align="center">
+
+## 🕸️ Connect Across the Spider-Verse 🕸️
+<div align="center">
+<a href="https://linkedin.com"><img src="https://img.shields.io/badge/LinkedIn-E62429?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://instagram.com"><img src="https://img.shields.io/badge/Instagram-B11313?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="mailto:yourmail@gmail.com"><img src="https://img.shields.io/badge/Gmail-8B0000?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</div>
+
+---
+
+# 🕸️ Tech Stack 🕸️
+
+<div align="center">
+<img src="69102175529154829.jpe" width=900 height=150>
+<br><br>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,git,github,vscode,pycharm,linux,docker,tensorflow,pytorch"/>
+</div>
+<br>
+<div align="center">
+
+![ML](https://img.shields.io/badge/Machine_Learning-E62429?style=for-the-badge)
+![DL](https://img.shields.io/badge/Deep_Learning-B11313?style=for-the-badge)
+![LLMs](https://img.shields.io/badge/LLMs-8B0000?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-E62429?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-B11313?style=for-the-badge)
+![LangGraph](https://img.shields.io/badge/LangGraph-8B0000?style=for-the-badge)
+![n8n](https://img.shields.io/badge/n8n-E62429?style=for-the-badge)
+<img src="https://img.shields.io/badge/👁️_Computer_Vision-D32F2F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/💬_NLP-C2185B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/📊_SQL-1976D2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/🚀_Streamlit-FF4B4B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/📓_Jupyter-F57C00?style=for-the-badge"/>
+
+</div>
+</div>
+---
+
+# 🕷️ Spider-Verse Mission Log
+
+```yaml
+Alias: Friendly Neighborhood AI Engineer
+
+Current Mission:
+  🕸️ Building AI that solves real-world problems
+
+Special Abilities:
+  🧠 Machine Learning
+  🤖 Deep Learning
+  💬 NLP
+  ⚡ Large Language Models
+  🕸️ Retrieval-Augmented Generation
+  👁️ Computer Vision
+
+Status:
+  🔥 On Patrol
+
+Enemy:
+  🐞 Bugs
+
+Power Source:
+  ☕ Coffee + Curiosity
+```
+
+---
+
+# 🕸️ Hero Stats 🕸️
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=nikita17-n&theme=tokyonight&hide_border=true&ring=FF0000&fire=FF1A1A&currStreakLabel=FF0000&sideNums=FF3B3B&currStreakNum=FF0000&sideLabels=FFFFFF&dates=AAAAAA&stroke=FF0000"/>
+
+<br><br>
+<div align="center">
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=nikita17-n&bg_color=0D1117&color=FFFFFF&line=FF0000&point=FF3B3B&area=true&area_color=660000&title_color=FF0000&hide_border=true"/>
+</div>
+
+---
+
+**"With great code comes great responsibility."**
+# 🚀 Featured Projects
+  -------------------------------------- ------------------------
+  🤖 Enterprise AI Knowledge Assistant   RAG · LangChain · LLMs
+  👁️ Face Recognition Attendance         OpenCV · Python
+  📰 Fake News Detection                 NLP · Scikit-learn
+  💬 Healthcare Chatbot                  Gemini · Streamlit
+  🚗 Car Price Prediction                Machine Learning
+
+------------------------------------------------------------------------
+
+<div align="center">
+<h3><b>"Every great AI project starts with a single commit."</b></h3>
+
+<img src="workflow.svg" width="100%"/>
+</div>
+
+<!-- <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nikita17-n/nikita17-n/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nikita17-n/nikita17-n/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/nikita17-n/nikita17-n/output/pacman-contribution-graph.svg">
+</picture>
+--- -->
+
+
+<p align="center">
+  <img src="Spidy.gif" width="900" height= 200 alt="Spider-Man">
+</p>
 <!-- ----------------------------------- -->
 <p align="center">
   <a href="https://github.com/PramudithaN/git-tulkun">
